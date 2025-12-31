@@ -1,0 +1,2 @@
+# Optional - only needed for clipboard functionality
+pyperclip==1.8.2
